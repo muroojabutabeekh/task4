@@ -1,0 +1,13 @@
+.services{
+    text-align: center;
+
+}
+.service{
+    display: inline-block;
+    width: 20%;
+    text-align: center;
+}
+i{
+    color: coral;
+}
+
